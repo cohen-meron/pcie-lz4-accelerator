@@ -1,12 +1,8 @@
-# Editor and IDE files
-.vscode/
-.idea/
-
 # OS files
 .DS_Store
 Thumbs.db
 
-# Temporary files
+# Temporary and backup files
 *.tmp
 *.swp
 *.bak
