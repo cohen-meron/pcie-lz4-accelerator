@@ -34,7 +34,16 @@ See [Architecture v1.0](docs/architecture/architecture-v1.0.md).
 
 ## Project Status
 
-The project is currently in the planning and repository setup phase.
+The project foundation and shared hardware specification are established.
+The QEMU PCIe device skeleton and BAR0 register model are implemented.
+
+**Completed:**
+- Issue #1: Create implementation repositories.
+- Issue #2: Define shared hardware and UAPI headers.
+- Issue #4: Implement PCIe device skeleton.
+- Issue #5: Implement BAR0 register model — 18 QTests passing.
+
+**Current milestone:** QEMU Device Implementation.
 
 Implementation is organized into four milestones:
 
